@@ -4,9 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7b5c9395-54e3-44d5-87d1-4a76d67ca167" name="Changes" comment="">
+    <list default="true" id="7b5c9395-54e3-44d5-87d1-4a76d67ca167" name="Changes" comment="clean big data algo">
+      <change afterPath="$PROJECT_DIR$/data-structure-collection/src/main/java/hashset/BaseHashSetAPI.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/live_coding/amazon/面试经历.txt" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/live_coding/amazon/面试经历.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data-structure-collection/src/main/java/hashset/BaseHashSet.java" beforeDir="false" afterPath="$PROJECT_DIR$/data-structure-collection/src/main/java/hashset/BaseHashSet.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,6 +46,65 @@
         <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
       </MavenGeneralSettings>
     </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000464992" />
+      <entry key="S2" value="1.0026113290959993" />
+      <entry key="S5" value="1.0926717108547446" />
+      <entry key="S10" value="1.3152997874654595" />
+      <entry key="S30" value="2.274358084134777" />
+      <entry key="S60" value="4.627847434650176" />
+      <entry key="M2" value="9.340062221588026" />
+      <entry key="M5" value="16.060425997049897" />
+      <entry key="M10" value="19.56394675376074" />
+      <entry key="M15" value="20.927567183349815" />
+      <entry key="M30" value="22.40308551068361" />
+      <entry key="H1" value="23.185743439886608" />
+      <entry key="H2" value="23.588840939107225" />
+      <entry key="H4" value="23.793402471447507" />
+      <entry key="D1" value="23.965424806786668" />
+      <entry key="W1" value="23.995057190901417" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.5256376814894363E-36" />
+      <entry key="MS500" value="7.265703194940791E-8" />
+      <entry key="S2" value="0.025131990209993234" />
+      <entry key="S5" value="0.39976422822374186" />
+      <entry key="S10" value="1.09217468966192" />
+      <entry key="S30" value="3.372050831834434" />
+      <entry key="S60" value="6.700717391264109" />
+      <entry key="M2" value="11.354403381670032" />
+      <entry key="M5" value="16.944334021262634" />
+      <entry key="M10" value="19.664111712645106" />
+      <entry key="M15" value="20.700501525179575" />
+      <entry key="M30" value="21.810499350810737" />
+      <entry key="H1" value="22.394924317207177" />
+      <entry key="H2" value="22.6948306330299" />
+      <entry key="H4" value="22.84675104914659" />
+      <entry key="D1" value="22.97436570148871" />
+      <entry key="W1" value="22.99633567736482" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.10657936147099457" />
+      <entry key="MS500" value="0.6390496894370321" />
+      <entry key="S2" value="0.9126089639663179" />
+      <entry key="S5" value="1.3891958956599015" />
+      <entry key="S10" value="2.3060031018591602" />
+      <entry key="S30" value="5.547457161956257" />
+      <entry key="S60" value="11.228363726942979" />
+      <entry key="M2" value="20.610905023953194" />
+      <entry key="M5" value="32.95605473487865" />
+      <entry key="M10" value="39.200085016849194" />
+      <entry key="M15" value="41.60850817882358" />
+      <entry key="M30" value="44.20331866035261" />
+      <entry key="H1" value="45.575407161493686" />
+      <entry key="H2" value="46.281008616228405" />
+      <entry key="H4" value="46.6388137779292" />
+      <entry key="D1" value="46.93956606135014" />
+      <entry key="W1" value="46.9913607759849" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7
@@ -201,11 +261,19 @@
     "Application.WordLadder.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "ToolWindowGit.ShowToolbar": "false",
     "git-widget-placeholder": "main",
+    "git.auto.fetch.suggestion.counter": "1",
     "jdk.selected.JAVA_MODULE": "17",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/Users/tongchen/Documents/Work My Projects/Software Development/AlgorithmDataStructures",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
@@ -233,7 +301,20 @@
       <recent name="collections.graph" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Application.BaseHashSet">
+    <configuration name="BaseHashSet" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="hashset.BaseHashSet" />
+      <module name="data-structure-collection" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="hashset.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="ProductArrayExceptSelf" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="leetcode6.ProductArrayExceptSelf" />
       <module name="effective-leetcode" />
@@ -262,9 +343,18 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.BaseHashSet" />
         <item itemvalue="Application.ProductArrayExceptSelf" />
       </list>
     </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
@@ -274,14 +364,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1732628371153</updated>
-    </task>
-    <task id="LOCAL-00406" summary="add word ladder bfs">
-      <option name="closed" value="true" />
-      <created>1791389750335</created>
-      <option name="number" value="00406" />
-      <option name="presentableId" value="LOCAL-00406" />
-      <option name="project" value="LOCAL" />
-      <updated>1791389750335</updated>
     </task>
     <task id="LOCAL-00407" summary="refresh word ladder bfs">
       <option name="closed" value="true" />
@@ -667,8 +749,19 @@
       <option name="project" value="LOCAL" />
       <updated>1792503710821</updated>
     </task>
-    <option name="localTasksCounter" value="455" />
+    <task id="LOCAL-00455" summary="clean big data algo">
+      <option name="closed" value="true" />
+      <created>1794758076306</created>
+      <option name="number" value="00455" />
+      <option name="presentableId" value="LOCAL-00455" />
+      <option name="project" value="LOCAL" />
+      <updated>1794758076306</updated>
+    </task>
+    <option name="localTasksCounter" value="456" />
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
@@ -694,7 +787,7 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="update array 2d and Largest Rectangle question" />
+    <option name="LOCAL_CHANGES_DETAILS_PREVIEW_SHOWN" value="false" />
     <MESSAGE value="refresh Largest Rectangle question" />
     <MESSAGE value="add largest number question" />
     <MESSAGE value="add Palindrome Partitioning question" />
@@ -719,7 +812,8 @@
     <MESSAGE value="add Increasing Triplet Subsequence question" />
     <MESSAGE value="refresh project" />
     <MESSAGE value="add amazon feature test" />
-    <option name="LAST_COMMIT_MESSAGE" value="add amazon feature test" />
+    <MESSAGE value="clean big data algo" />
+    <option name="LAST_COMMIT_MESSAGE" value="clean big data algo" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
