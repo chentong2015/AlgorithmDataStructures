@@ -4,10 +4,98 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7b5c9395-54e3-44d5-87d1-4a76d67ca167" name="Changes" comment="clean big data algo">
-      <change afterPath="$PROJECT_DIR$/data-structure-collection/src/main/java/hashset/BaseHashSetAPI.java" afterDir="false" />
+    <list default="true" id="7b5c9395-54e3-44d5-87d1-4a76d67ca167" name="Changes" comment="refresh hash set">
+      <change afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/union_find/Coding Example.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/union_find/并查集和.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data-structure-collection/src/main/java/hashset/BaseHashSet.java" beforeDir="false" afterPath="$PROJECT_DIR$/data-structure-collection/src/main/java/hashset/BaseHashSet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/bits/IntegerReplacement.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/bits/IntegerReplacement.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/bits/QuestionBitArray.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/bits/QuestionBitArray.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/bits/QuestionBits01.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/bits/QuestionBits01.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/bits/QuestionBits02.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/bits/QuestionBits02.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/bits/位运算.txt" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/bits/位运算.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/iteration/BaseIteration.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/iteration/BaseIteration.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/iteration/GasStation.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/iteration/GasStation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/iteration/HouseRobber.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/iteration/HouseRobber.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/iteration/JumpGame.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/iteration/JumpGame.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/iteration/SortingThreeGroups.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/iteration/SortingThreeGroups.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/iteration/StepClimbingStairs.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/iteration/StepClimbingStairs.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/iteration/impl/PeekingIterator.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/iteration/impl/PeekingIterator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/iteration/迭代的本质.txt" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/iteration/迭代的本质.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/math/BaseMath1.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/math/BaseMath1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/math/BaseMath2.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/math/BaseMath2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/math/BulbSwitcher.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/math/BulbSwitcher.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/math/CountGoodNumbers.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/math/CountGoodNumbers.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/math/DistinctPrimeFactors.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/math/DistinctPrimeFactors.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/math/HappyNumber.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/math/HappyNumber.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/math/MaxPointsOnLine.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/math/MaxPointsOnLine.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/math/SequentialDigits.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/math/SequentialDigits.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/math/数学运算.txt" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/math/数学运算.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/random/GeQuestion.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/random/GeQuestion.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/random/RandomArrayShuffle.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/random/RandomArrayShuffle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/random/RandomDrawingLots.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/random/RandomDrawingLots.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/random/RandomQuestion.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/random/RandomQuestion.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/recursion/BaseRecursion.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/recursion/BaseRecursion.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/recursion/CountAndSay.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/recursion/CountAndSay.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/recursion/StoneGame.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/recursion/StoneGame.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/recursion/递归算法.txt" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/recursion/递归算法.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/MedianTwoSortedArrays.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/MedianTwoSortedArrays.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/MinAbsoluteSumDiff.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/MinAbsoluteSumDiff.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/TernarySearchTemplate.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/TernarySearchTemplate.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/template1/BinarySearchTemplate1.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/template1/BinarySearchTemplate1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/template1/FindPivotInteger.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/template1/FindPivotInteger.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/template1/FirstLastElementSortedArray.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/template1/FirstLastElementSortedArray.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/template1/KokoEatingBananas.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/template1/KokoEatingBananas.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/template1/SplitArrayLargestSum.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/template1/SplitArrayLargestSum.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/template1/SuccessfulPairsSpellsPotions.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/template1/SuccessfulPairsSpellsPotions.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/template2/BinarySearchTemplate2.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/template2/BinarySearchTemplate2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/template2/FindFirstBadVersion.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/template2/FindFirstBadVersion.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/template2/FindKClosestElements.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/template2/FindKClosestElements.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/template2/FindMinRotatedSortedArray.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/template2/FindMinRotatedSortedArray.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/template2/FindPeakElement.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/template2/FindPeakElement.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/template3/BinarySearchTemplate3.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/template3/BinarySearchTemplate3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/template3/ComputeSquareRoot.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/template3/ComputeSquareRoot.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/template3/FindClosestValue.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/template3/FindClosestValue.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/二分搜索Array.txt" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/二分搜索Array.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/二分搜索Collections.txt" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/二分搜索Collections.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/searching/二分搜索算法.txt" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/search/二分搜索算法.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/CustomComparators.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/CustomComparators.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/ReorderDataLogFiles.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/ReorderDataLogFiles.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/TopKFrequentWords.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/TopKFrequentWords.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/impl/bucket_sort/BucketSorting.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/impl/bucket_sort/BucketSorting.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/impl/count_sort/CountSorting.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/impl/count_sort/CountSorting.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/impl/count_sort/CountSortingExample.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/impl/count_sort/CountSortingExample.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/impl/count_sort/HIndexQuestion.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/impl/count_sort/HIndexQuestion.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/impl/merge_sort/MergeSorting.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/impl/merge_sort/MergeSorting.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/impl/merge_sort/SmallerNumbersAfterSelf.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/impl/merge_sort/SmallerNumbersAfterSelf.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/impl/merge_sort/归并排序.png" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/impl/merge_sort/归并排序.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/impl/quick_select/QuickSelect.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/impl/quick_select/QuickSelect.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/impl/quick_select/快速查找TopK.txt" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/impl/quick_select/快速查找TopK.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/impl/quick_sort/QuickSorting.java" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/impl/quick_sort/QuickSorting.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/impl/quick_sort/快速排序.png" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/impl/quick_sort/快速排序.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/impl/quick_sort/快速排序复杂度.txt" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/impl/quick_sort/快速排序复杂度.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/impl/复杂度对比.png" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/impl/复杂度对比.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/impl/排序算法.txt" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/impl/排序算法.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/数组排序API.txt" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/数组排序API.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/effective-algorithms/src/main/java/basic/sorting/集合排序API.txt" beforeDir="false" afterPath="$PROJECT_DIR$/effective-algorithms/src/main/java/core/sort/集合排序API.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/Hackerrank.png" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/Hackerrank.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/adobe/FibonacciQuestion.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/adobe/FibonacciQuestion.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/adobe/MRUQueue.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/adobe/MRUQueue.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/amazon/Code Question.png" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/amazon/Code Question.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/amazon/Code Repo.png" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/amazon/Code Repo.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/amazon/max_bit_score/MaxBitwiseScore.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/amazon/max_bit_score/MaxBitwiseScore.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/amazon/max_health_server/Max Health Server.png" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/amazon/max_health_server/Max Health Server.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/amazon/max_health_server/MaximumHealthServer.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/amazon/max_health_server/MaximumHealthServer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/amazon/min_passed_time/MinServerPassedTime.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/amazon/min_passed_time/MinServerPassedTime.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/egencia/ProductDiscounter.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/egencia/ProductDiscounter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/egencia/WordFrequencyCounter.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/egencia/WordFrequencyCounter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/murex/CheckNeighboring.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/murex/CheckNeighboring.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/murex/FindRepeatedWord.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/murex/FindRepeatedWord.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/murex/FindSuspectFunction.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/murex/FindSuspectFunction.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/murex/ToMurexLatin.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/murex/ToMurexLatin.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/murex/bfs_dfs/BfsDfsQuestion1.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/murex/bfs_dfs/BfsDfsQuestion1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/murex/bfs_dfs/BfsDfsQuestion2.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/murex/bfs_dfs/BfsDfsQuestion2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/natixis/NatixisQuestion.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/natixis/NatixisQuestion.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/working-interviews/src/main/java/assessment_online/sgbank/CodingQuestion.java" beforeDir="false" afterPath="$PROJECT_DIR$/working-interviews/src/main/java/assess_online/sgbank/CodingQuestion.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,61 +137,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000464992" />
-      <entry key="S2" value="1.0026113290959993" />
-      <entry key="S5" value="1.0926717108547446" />
-      <entry key="S10" value="1.3152997874654595" />
-      <entry key="S30" value="2.274358084134777" />
-      <entry key="S60" value="4.627847434650176" />
-      <entry key="M2" value="9.340062221588026" />
-      <entry key="M5" value="16.060425997049897" />
-      <entry key="M10" value="19.56394675376074" />
-      <entry key="M15" value="20.927567183349815" />
-      <entry key="M30" value="22.40308551068361" />
-      <entry key="H1" value="23.185743439886608" />
-      <entry key="H2" value="23.588840939107225" />
-      <entry key="H4" value="23.793402471447507" />
-      <entry key="D1" value="23.965424806786668" />
-      <entry key="W1" value="23.995057190901417" />
+      <entry key="MS100" value="1.0013340236882367" />
+      <entry key="MS500" value="1.2661124997500672" />
+      <entry key="S2" value="1.82667719319971" />
+      <entry key="S5" value="3.018154204046128" />
+      <entry key="S10" value="5.068067047693171" />
+      <entry key="S30" value="9.754944135694664" />
+      <entry key="S60" value="16.52032644598271" />
+      <entry key="M2" value="29.948639052081404" />
+      <entry key="M5" value="54.73533197248238" />
+      <entry key="M10" value="73.08409608712496" />
+      <entry key="M15" value="81.83420800648472" />
+      <entry key="M30" value="92.59091578498057" />
+      <entry key="H1" value="98.91509840230191" />
+      <entry key="H2" value="102.35547584974769" />
+      <entry key="H4" value="104.1512844315013" />
+      <entry key="D1" value="105.68812418533446" />
+      <entry key="W1" value="105.95535321830134" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.5256376814894363E-36" />
-      <entry key="MS500" value="7.265703194940791E-8" />
-      <entry key="S2" value="0.025131990209993234" />
-      <entry key="S5" value="0.39976422822374186" />
-      <entry key="S10" value="1.09217468966192" />
-      <entry key="S30" value="3.372050831834434" />
-      <entry key="S60" value="6.700717391264109" />
-      <entry key="M2" value="11.354403381670032" />
-      <entry key="M5" value="16.944334021262634" />
-      <entry key="M10" value="19.664111712645106" />
-      <entry key="M15" value="20.700501525179575" />
-      <entry key="M30" value="21.810499350810737" />
-      <entry key="H1" value="22.394924317207177" />
-      <entry key="H2" value="22.6948306330299" />
-      <entry key="H4" value="22.84675104914659" />
-      <entry key="D1" value="22.97436570148871" />
-      <entry key="W1" value="22.99633567736482" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="3.025234111572199E-106" />
+      <entry key="S5" value="1.0814757175544444E-42" />
+      <entry key="S10" value="1.7963813154925696E-21" />
+      <entry key="S30" value="3.9804262948748995E-7" />
+      <entry key="S60" value="0.002302178737093981" />
+      <entry key="M2" value="0.21046175498920833" />
+      <entry key="M5" value="3.437384002265401" />
+      <entry key="M10" value="8.856785086725393" />
+      <entry key="M15" value="12.163224330557636" />
+      <entry key="M30" value="16.718585610451242" />
+      <entry key="H1" value="19.60724436054676" />
+      <entry key="H2" value="21.235399080743743" />
+      <entry key="H4" value="22.099944853236433" />
+      <entry key="D1" value="22.847463203910834" />
+      <entry key="W1" value="22.97814630798687" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.10657936147099457" />
-      <entry key="MS500" value="0.6390496894370321" />
-      <entry key="S2" value="0.9126089639663179" />
-      <entry key="S5" value="1.3891958956599015" />
-      <entry key="S10" value="2.3060031018591602" />
-      <entry key="S30" value="5.547457161956257" />
-      <entry key="S60" value="11.228363726942979" />
-      <entry key="M2" value="20.610905023953194" />
-      <entry key="M5" value="32.95605473487865" />
-      <entry key="M10" value="39.200085016849194" />
-      <entry key="M15" value="41.60850817882358" />
-      <entry key="M30" value="44.20331866035261" />
-      <entry key="H1" value="45.575407161493686" />
-      <entry key="H2" value="46.281008616228405" />
-      <entry key="H4" value="46.6388137779292" />
-      <entry key="D1" value="46.93956606135014" />
-      <entry key="W1" value="46.9913607759849" />
+      <entry key="MS100" value="0.9214673316833306" />
+      <entry key="MS500" value="1.247410237656133" />
+      <entry key="S2" value="1.8207421355617943" />
+      <entry key="S5" value="3.0145595967239855" />
+      <entry key="S10" value="5.065217317866883" />
+      <entry key="S30" value="9.753165852529733" />
+      <entry key="S60" value="16.5209962854626" />
+      <entry key="M2" value="30.155922862495395" />
+      <entry key="M5" value="58.1615504703621" />
+      <entry key="M10" value="81.92743288560779" />
+      <entry key="M15" value="93.9853138791813" />
+      <entry key="M30" value="109.3012856381173" />
+      <entry key="H1" value="118.51755448252824" />
+      <entry key="H2" value="123.58828950067512" />
+      <entry key="H4" value="126.24988584304789" />
+      <entry key="D1" value="128.5353561775477" />
+      <entry key="W1" value="128.93346631368206" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -265,13 +353,15 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "ToolWindowGit.ShowToolbar": "false",
     "git-widget-placeholder": "main",
-    "git.auto.fetch.suggestion.counter": "1",
+    "git.auto.fetch.suggestion.counter": "2",
     "jdk.selected.JAVA_MODULE": "17",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/Users/tongchen/Documents/Work My Projects/Software Development/AlgorithmDataStructures",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "project.structure.last.edited": "Project",
@@ -284,11 +374,11 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Work\Work My Projects\Software Development\AlgorithmDataStructures\effective-algorithms\src\main\java\core\search" />
+      <recent name="C:\Work\Work My Projects\Software Development\AlgorithmDataStructures\effective-algorithms\src\main\java\core\search\binary_search" />
       <recent name="$PROJECT_DIR$/effective-algorithms/src/main/java/master/sliding_window/count_window" />
       <recent name="$PROJECT_DIR$/effective-algorithms/src/main/java/master/sliding_window/dynamic_window" />
       <recent name="$PROJECT_DIR$/data-structure-nonlinear/src/main/java/graph" />
-      <recent name="$PROJECT_DIR$/data-structure-nonlinear/src/main/java/graph/min_path" />
-      <recent name="$PROJECT_DIR$/effective-leetcode/src/main/java/leetcode5" />
     </key>
     <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
       <recent name="" />
@@ -788,7 +878,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="LOCAL_CHANGES_DETAILS_PREVIEW_SHOWN" value="false" />
-    <MESSAGE value="refresh Largest Rectangle question" />
     <MESSAGE value="add largest number question" />
     <MESSAGE value="add Palindrome Partitioning question" />
     <MESSAGE value="update matrix questions" />
@@ -813,7 +902,8 @@
     <MESSAGE value="refresh project" />
     <MESSAGE value="add amazon feature test" />
     <MESSAGE value="clean big data algo" />
-    <option name="LAST_COMMIT_MESSAGE" value="clean big data algo" />
+    <MESSAGE value="refresh hash set" />
+    <option name="LAST_COMMIT_MESSAGE" value="refresh hash set" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
